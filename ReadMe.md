@@ -193,7 +193,7 @@ https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec?name=Test&email=test@test
 If a new row appears in the **Leads** sheet, everything is working correctly.
 
 ---
-
+#Live:https://6a64fcc19167599d8c1e06cc--symphonious-hummingbird-883a8c.netlify.app/
 # Current Limitations
 
 The project works well as a lightweight lead collection system, but there are a few things that could be improved in the future.
